@@ -663,6 +663,68 @@
   transform: translateY(-2px);
 }
 
+/* ---------- VIDEO TESTIMONIAL ---------- */
+.videoStory {
+  padding: 80px 24px;
+  background: var(--qb-bg-soft);
+  border-top: 1px solid var(--qb-border);
+}
+
+.videoStoryInner {
+  max-width: 1040px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr minmax(0, 400px);
+  gap: 64px;
+  align-items: center;
+}
+
+.videoStoryCta {
+  margin-top: 28px;
+}
+
+/* The source reel is 9:16 with empty margins above and below its content,
+   so a 3:4 crop trims the dead space and leaves room for the controls. */
+.videoFrame {
+  width: 100%;
+  max-width: 400px;
+  margin: 0 auto;
+  aspect-ratio: 3 / 4;
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1px solid var(--qb-border);
+  box-shadow: var(--qb-shadow-lg);
+  background: #f4f2e8;
+}
+
+.videoFrame video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.videoFrame video:fullscreen {
+  object-fit: contain;
+  background: #000000;
+}
+
+@media (max-width: 900px) {
+  .videoStory {
+    padding: 56px 24px;
+  }
+
+  .videoStoryInner {
+    grid-template-columns: 1fr;
+    gap: 32px;
+    text-align: center;
+  }
+
+  .videoStoryInner .sectionLead {
+    margin: 0 auto;
+  }
+}
+
 /* ---------- TESTIMONIAL SPOTLIGHT ---------- */
 .testimonials {
   padding: 0;

@@ -4,6 +4,7 @@ import Link from '@docusaurus/Link';
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import Reveal from '@site/src/components/Reveal';
 import BookingForm from '@site/src/components/BookingForm';
+import AutoPlayVideo from '@site/src/components/AutoPlayVideo';
 import styles from './index.module.css';
 
 const services = [
@@ -366,6 +367,37 @@ export default function Home(): ReactNode {
                 <h3>Ready to solve these challenges?</h3>
                 <p>Get your free process audit and see how we can help</p>
                 <Link to="/book-an-appointment">Get Your Free Process Audit</Link>
+              </div>
+            </Reveal>
+          </div>
+        </section>
+
+        {/* VIDEO TESTIMONIAL */}
+        <section className={styles.videoStory}>
+          <div className={styles.videoStoryInner}>
+            <Reveal variant="left">
+              <div>
+                <p className={styles.sectionEyebrow}>Video testimonial</p>
+                <h2 className={styles.sectionTitle}>Hear It From Dr. Divya Arora</h2>
+                <p className={styles.sectionLead}>
+                  A general dentist shares, in their own words, what it is like to
+                  work with Qiaben for dental billing.
+                </p>
+                <div className={styles.videoStoryCta}>
+                  <Link className={styles.ctaPrimary} to="/book-an-appointment">
+                    Get Free Consultation
+                  </Link>
+                </div>
+              </div>
+            </Reveal>
+            <Reveal>
+              <div className={styles.videoFrame}>
+                <AutoPlayVideo
+                  preload="none"
+                  poster={useBaseUrl('/video/qiaben-client-testimonial-poster.jpg')}
+                  aria-label="Video testimonial from Dr. Divya Arora, general dentist">
+                  <source src={useBaseUrl('/video/qiaben-client-testimonial.mp4')} type="video/mp4" />
+                </AutoPlayVideo>
               </div>
             </Reveal>
           </div>
